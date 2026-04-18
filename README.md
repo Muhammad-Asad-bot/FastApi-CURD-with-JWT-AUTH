@@ -61,3 +61,13 @@ set PYTHONPATH=. & python -m pytest -q
 - Use `Authorization: Bearer <token>` for all protected routes.
 - Soft delete uses `is_deleted` flags.
 - Background task prints due-soon reminder when due_date is tomorrow.
+
+
+## 👤 Author
+
+Muhammad Asad  
+Python AI Engineer  
+
+- GitHub: https://github.com/your-username  
+- Email: your.email@example.com  
+- LinkedIn: https://www.linkedin.com/in/your-profile  
