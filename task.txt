@@ -1,0 +1,21 @@
+Task: Build a Simple Task Management API (Projects) with Authentication
+Requirements / User Stories:
+Users can register and login (JWT token based auth is preferred).
+Authenticated users can:
+Create, read, update, delete their own tasks (title, description, status: todo/in-progress/done, due_date, priority: low/medium/high).
+Group tasks into projects (project has name, description, owner).
+List their projects + tasks filtered by project.
+Mark task as completed.
+Soft-delete tasks/projects (is_deleted flag instead of hard delete).
+Use PostgreSQL (or SQLite for simplicity) + SQLAlchemy (async session if possible).
+Use Pydantic v2 models for request/response validation (separate schemas for create/read/update).
+Implement proper dependency injection for:
+Current user
+Database session
+Add basic input validation and meaningful HTTP error responses (400, 401, 403, 404).
+Write at least 4–6 pytest tests (e.g. create task, list tasks unauthorized, update own task, try to update someone else's task → 403).
+Use background tasks for one simple thing (example: send dummy "task due soon" email simulation when due_date is tomorrow — just print to console).
+Provide README with:
+How to install/run (docker-compose bonus but not required)
+How to run tests
+Endpoints overview (or rely on /docs)
