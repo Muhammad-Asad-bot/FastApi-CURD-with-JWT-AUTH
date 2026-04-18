@@ -68,6 +68,6 @@ set PYTHONPATH=. & python -m pytest -q
 Muhammad Asad  
 Python AI Engineer  
 
-- GitHub: https://github.com/your-username  
-- Email: your.email@example.com  
-- LinkedIn: https://www.linkedin.com/in/your-profile  
+
+- Email: 92logics3333@gmail.com 
+- LinkedIn: https://www.linkedin.com/in/muhammad-asad-269354251/  
